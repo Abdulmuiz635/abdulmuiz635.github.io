@@ -1,0 +1,88 @@
+{
+  "workData": [
+    {
+      "slug": "sidedoor",
+      "image": "/images/work/sidedoor.svg",
+      "title": "SideDoor — Session Hijack Detection Lab",
+      "category": "Detection Engineering",
+      "summary": "A reproducible lab that stages an MFA-bypass session-hijack and the detection layer that actually catches it, without leaning on volume or a single anomaly.",
+      "highlights": [
+        "Six context-comparison rules, four shipped as Sigma, that flag a session token used from a context it was never issued under.",
+        "Multi-signal correlation across IP, device, JA4/TLS and timing, with honest false-positive tuning validated by automated tests.",
+        "Designed to stay quiet on benign traffic and fire only on the replay."
+      ],
+      "tech": "Python · Sigma · OpenSearch · OIDC · TLS / JA4",
+      "repo": "https://github.com/Abdulmuiz635/SideDoor"
+    },
+    {
+      "slug": "verdict",
+      "image": "/images/work/verdict.svg",
+      "title": "Verdict — Vulnerability Triage Copilot",
+      "category": "AI / Agents · Codegeist 2026",
+      "summary": "A grounded security risk-reasoning agent on Atlassian Forge where a deterministic engine owns the decision and the model only writes the prose.",
+      "highlights": [
+        "A deterministic risk engine makes the call; Rovo and Atlassian AI phrase it, and a grounding guard drops any claim that cannot cite a source.",
+        "Enriches findings from NVD, CISA KEV and EPSS, then routes them to owners via Bitbucket CODEOWNERS.",
+        "Remembers duplicates so the same finding is not re-litigated twice."
+      ],
+      "tech": "Forge · Rovo · Jira · Bitbucket · NVD / KEV / EPSS",
+      "repo": "https://github.com/Abdulmuiz635/verdict-triage-copilot"
+    },
+    {
+      "slug": "ir-agent",
+      "image": "/images/work/ir-agent.svg",
+      "title": "AI Incident Response & Vulnerability Agent",
+      "category": "AI / Agents · Visa Harness",
+      "summary": "An IR and vulnerability agent that does not just generate findings, it proves them before a human ever sees them.",
+      "highlights": [
+        "Adversarial verification confirms a finding is actually exploitable, not just plausible.",
+        "Multiple agents must agree before a result is kept.",
+        "A review panel grades proposed fixes, so only triage an analyst can act on reaches a human."
+      ],
+      "tech": "Python · LLM Agents · Visa Vulnerability Harness · Adversarial Verification",
+      "repo": ""
+    },
+    {
+      "slug": "advisory-pipeline",
+      "image": "/images/work/advisory.svg",
+      "title": "AI-Augmented Security Advisory Pipeline",
+      "category": "Automation · Deployed for a client",
+      "summary": "A deployed, client-facing pipeline that turns raw vulnerability feeds into prioritized monthly advisories and replaced a manual analyst workflow.",
+      "highlights": [
+        "Ingests NVD, CISA KEV and GitHub Advisory data and vets each CVE against the client's own stack.",
+        "Prioritizes by exploited status and severity before anything reaches a report.",
+        "Generates formatted monthly advisories with a human-review checkpoint."
+      ],
+      "tech": "Python · NVD API · CISA KEV · GitHub Advisory",
+      "repo": ""
+    },
+    {
+      "slug": "easm",
+      "image": "/images/work/easm.svg",
+      "title": "External Attack Surface Management",
+      "category": "Platform",
+      "summary": "A multi-client platform that continuously discovers an organization's external footprint and ranks what is actually exploitable.",
+      "highlights": [
+        "Discovers subdomains, exposed IPs, ports, services and TLS certificates on a schedule.",
+        "Correlates the footprint against live NVD, CISA KEV and EPSS data.",
+        "Surfaces prioritized, exploitable issues through an analytics dashboard."
+      ],
+      "tech": "React · FastAPI · Python · NVD / KEV / EPSS",
+      "repo": ""
+    },
+    {
+      "slug": "email-impersonation",
+      "image": "/images/work/email-impersonation.svg",
+      "title": "Email Impersonation Detection",
+      "category": "Detection Engineering",
+      "summary": "An OSINT-driven engine that exposes live email-impersonation infrastructure before it is ever used against you.",
+      "highlights": [
+        "Generates address variants through systematic name-mangling.",
+        "Validates each one via DNS / MX resolution and SMTP probing.",
+        "Adds VIP management, WebSocket progress streaming and automated alerting."
+      ],
+      "tech": "FastAPI · Python · OSINT · DNS / SMTP · WebSockets",
+      "repo": ""
+    }
+  ]
+}

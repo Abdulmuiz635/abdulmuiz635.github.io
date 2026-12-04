@@ -1,0 +1,82 @@
+{
+  "contactBar": {
+    "contactItems": [
+      {
+        "type": "email",
+        "label": "oladipupoabdulmuiz@gmail.com",
+        "icon": "/images/icon/mail-icon.svg",
+        "link": "mailto:oladipupoabdulmuiz@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+234 902 0676 314",
+        "icon": "/images/icon/call-icon.svg",
+        "link": "tel:+2349020676314"
+      },
+      {
+        "type": "website",
+        "label": "abdulmuiz.online",
+        "icon": "/images/icon/web-icon.svg",
+        "link": "https://abdulmuiz.online"
+      }
+    ],
+    "socialItems": [
+      {
+        "platform": "linkedin",
+        "icon": "/images/icon/linkedin-icon.svg",
+        "link": "https://linkedin.com/in/annafiabdulmuiz"
+      },
+      {
+        "platform": "github",
+        "icon": "/images/icon/github-icon.svg",
+        "link": "https://github.com/Abdulmuiz635"
+      }
+    ]
+  },
+  "educationData": {
+    "education": [
+      {
+        "title": "B.Sc. Cybersecurity — 2026",
+        "description": "Second Class Honours (Upper Division), 4.25 of 5.0. Concentration in detection engineering, threat intelligence, and applied machine learning for security."
+      },
+      {
+        "title": "Microsoft Certified — Data & AI Security Engineer",
+        "description": "Securing data and AI workloads across the Microsoft cloud, from identity and governance through model and pipeline protection."
+      },
+      {
+        "title": "Anthropic — Model Context Protocol (MCP)",
+        "description": "Building and securing tools and agents on the Model Context Protocol, the integration layer that connects language models to external systems."
+      },
+      {
+        "title": "ISC2 CC · AWS Cloud Practitioner · Cisco CCNA · Oracle Agentic AI · Google Cybersecurity",
+        "description": "Certifications spanning security operations, cloud and networking, agentic AI, and the broader cybersecurity discipline."
+      }
+    ],
+    "skills": [
+      { "name": "Detection Engineering", "icon": "/images/icon/skill-dot.svg", "rating": 5 },
+      { "name": "Threat Intelligence", "icon": "/images/icon/skill-dot.svg", "rating": 5 },
+      { "name": "Python", "icon": "/images/icon/skill-dot.svg", "rating": 5 },
+      { "name": "AI / LLM Agents", "icon": "/images/icon/skill-dot.svg", "rating": 5 },
+      { "name": "MITRE ATT&CK", "icon": "/images/icon/skill-dot.svg", "rating": 4 },
+      { "name": "MLSecOps", "icon": "/images/icon/skill-dot.svg", "rating": 4 }
+    ]
+  },
+  "contactLinks": {
+    "socialLinks": [
+      { "title": "LinkedIn", "href": "https://linkedin.com/in/annafiabdulmuiz" },
+      { "title": "GitHub", "href": "https://github.com/Abdulmuiz635" }
+    ],
+    "contactInfo": [
+      {
+        "type": "email",
+        "label": "oladipupoabdulmuiz@gmail.com",
+        "link": "mailto:oladipupoabdulmuiz@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+234 902 0676 314",
+        "link": "tel:+2349020676314"
+      }
+    ]
+  }
+}

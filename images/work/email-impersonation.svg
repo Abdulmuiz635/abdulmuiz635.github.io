@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="570" height="320" viewBox="0 0 570 320" fill="none">
+<rect width="570" height="320" fill="#0f1013"/>
+<rect x="0.75" y="0.75" width="568.5" height="318.5" fill="none" stroke="#24272d" stroke-width="1.5"/>
+<g stroke="#ffffff" stroke-opacity="0.08" stroke-width="2" fill="none"><rect x="372" y="104" width="134" height="92" rx="8"/><path d="M372 114 l67 46 l67 -46"/><circle cx="516" cy="110" r="22" stroke-opacity="0.13"/><path d="M516 100 v13" stroke-opacity="0.13" stroke-width="3"/><path d="M516 118 v2" stroke-opacity="0.13" stroke-width="3"/></g>
+<text x="40" y="58" font-family="monospace" font-size="13" letter-spacing="3" fill="#9aa0a6">06 / DETECTION</text>
+<text x="40" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#f4f5f6">Email Impersonation</text>
+<text x="40" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#f4f5f6">Detection</text>
+<rect x="40" y="212" width="64" height="2" fill="#f4f5f6"/>
+<text x="40" y="258" font-family="monospace" font-size="15" fill="#9aa0a6">FastAPI · OSINT · DNS / SMTP</text>
+</svg>

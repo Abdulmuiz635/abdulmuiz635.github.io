@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="570" height="320" viewBox="0 0 570 320" fill="none">
+<rect width="570" height="320" fill="#0f1013"/>
+<rect x="0.75" y="0.75" width="568.5" height="318.5" fill="none" stroke="#24272d" stroke-width="1.5"/>
+<g stroke="#ffffff" stroke-opacity="0.08" stroke-width="2" fill="none"><path d="M450 72 l66 22 v52 c0 52 -38 80 -66 96 c-28 -16 -66 -44 -66 -96 v-52 z"/><circle cx="450" cy="150" r="13"/><path d="M450 150 v30" stroke-width="6"/></g>
+<text x="40" y="58" font-family="monospace" font-size="13" letter-spacing="3" fill="#9aa0a6">01 / DETECTION</text>
+<text x="40" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#f4f5f6">SideDoor</text>
+<text x="40" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#f4f5f6">Session Hijack Detection</text>
+<rect x="40" y="212" width="64" height="2" fill="#f4f5f6"/>
+<text x="40" y="258" font-family="monospace" font-size="15" fill="#9aa0a6">Python · Sigma · OpenSearch</text>
+</svg>
